@@ -1,0 +1,89 @@
+# Noctalia Greeter
+
+**_quiet by design_**
+
+<p align="center">
+  <img src="https://assets.noctalia.dev/noctalia-logo.svg?v=2" alt="Noctalia Logo" style="width: 192px" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/noctalia-dev/noctalia-greet/commits">
+    <img src="https://img.shields.io/github/last-commit/noctalia-dev/noctalia-greet?style=for-the-badge&labelColor=0C0D11&color=A8AEFF&logo=git&logoColor=FFFFFF&label=commit" alt="Last commit" />
+  </a>
+  <a href="https://github.com/noctalia-dev/noctalia-greet/stargazers">
+    <img src="https://img.shields.io/github/stars/noctalia-dev/noctalia-greet?style=for-the-badge&labelColor=0C0D11&color=A8AEFF&logo=github&logoColor=FFFFFF" alt="GitHub stars" />
+  </a>
+  <a href="https://docs.noctalia.dev">
+    <img src="https://img.shields.io/badge/docs-A8AEFF?style=for-the-badge&logo=gitbook&logoColor=FFFFFF&labelColor=0C0D11" alt="Documentation" />
+  </a>
+  <a href="https://discord.noctalia.dev">
+    <img src="https://img.shields.io/badge/discord-A8AEFF?style=for-the-badge&labelColor=0C0D11&logo=discord&logoColor=FFFFFF" alt="Discord" />
+  </a>
+</p>
+
+---
+
+> ⚠️ **WARNING** ⚠️  
+> `noctalia-greet` is VERY early in development, please be aware that there might be crashes, bugs etc.  
+> This is basically an alpha, while I did test it thoroughly without issues, that doesnt mean that there won't be any.
+
+---
+
+## 🚀 Getting Started
+
+**New to Noctalia Greeter?**  
+
+Quick install:
+
+`git clone https://github.com/noctalia-dev/noctalia-greet && cd noctalia-greet`
+
+`chmod +x noctalia-greet-install.sh`
+
+`./noctalia-greet-install.sh`
+  
+**Need help?** Join our [Discord community](https://discord.noctalia.dev).
+
+---
+
+## 🖥️ Wayland Compositors
+
+Noctalia Greeter provides native support for **Niri** and **Hyprland**. If you want to use the greeter with a different compositor, you will have to edit the `Assets/noctalia-greet.sh` script and also add a separate config for your compositor.
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions of any size - bug fixes, new features, documentation improvements, or custom themes and configs.
+
+**Get involved:**
+- **Found a bug?** [Open an issue](https://github.com/noctalia-dev/noctalia-greet/issues/new)
+- **Want to code?** Check out our [development guidelines](https://docs.noctalia.dev/development/guideline)
+- **Need help?** Join our [Discord](https://discord.noctalia.dev)
+
+---
+
+## 💜 Credits
+
+A heartfelt thank you to our incredible community of [**contributors**](https://github.com/noctalia-dev/noctalia-greet/graphs/contributors). We are immensely grateful for your dedicated participation and the constructive feedback you've provided, which continue to shape and improve our project for everyone.
+
+---
+
+## ☕ Donation
+
+While all donations are greatly appreciated, they are completely voluntary.
+
+<a href="https://ko-fi.com/lysec">
+  <img src="https://img.shields.io/badge/donate-ko--fi-A8AEFF?style=for-the-badge&logo=kofi&logoColor=FFFFFF&labelColor=0C0D11" alt="Ko-Fi" />
+</a>
+
+### Thank you to everyone who supports the project 💜!
+* Gohma
+* DiscoCevapi
+* <a href="https://pika-os.com/" target="_blank">PikaOS</a>
+
+
+---
+
+## 📄 License
+
+MIT License - see [LICENSE](./LICENSE) for details.
